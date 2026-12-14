@@ -7,6 +7,7 @@ Official code, standalone `MatIEC -> C -> GCC` execution evaluator, documentatio
 | Resource | Location |
 | --- | --- |
 | **GitHub Repository (Code & Evaluator)** | [https://github.com/zwpride/PLC-Bench](https://github.com/zwpride/PLC-Bench) |
+| **Industrial-Coder Directory** | [CSJianYang/Industrial-Coder/PLC-Coder](https://github.com/CSJianYang/Industrial-Coder/tree/main/PLC-Coder) |
 | **HuggingFace Collection (All Releases)** | [PLC-Bench Collection](https://huggingface.co/collections/Multilingual-Multimodal-NLP/plc-bench-6b1e82e9279c29b5f1b10a88) |
 | **HuggingFace Dataset** | [`Multilingual-Multimodal-NLP/PLC-Bench`](https://huggingface.co/datasets/Multilingual-Multimodal-NLP/PLC-Bench) |
 | **SFT Baseline (7.6B BF16)** | [`Multilingual-Multimodal-NLP/PLC-SFT`](https://huggingface.co/Multilingual-Multimodal-NLP/PLC-SFT) |
